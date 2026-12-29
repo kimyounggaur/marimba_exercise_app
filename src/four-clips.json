@@ -1,0 +1,655 @@
+{
+  "grip_5": {
+    "interval": "5th",
+    "mallets_1_to_4_over": [
+      "C4",
+      "G4",
+      "C5",
+      "G5"
+    ],
+    "heads_apart_mm": {
+      "L": 265,
+      "R": 243
+    }
+  },
+  "grip_2": {
+    "interval": "2nd",
+    "mallets_1_to_4_over": [
+      "C4",
+      "D4",
+      "F5",
+      "G5"
+    ],
+    "heads_apart_mm": {
+      "L": 69,
+      "R": 61
+    }
+  },
+  "grip_3": {
+    "interval": "3rd",
+    "mallets_1_to_4_over": [
+      "C4",
+      "E4",
+      "E5",
+      "G5"
+    ],
+    "heads_apart_mm": {
+      "L": 134,
+      "R": 120
+    }
+  },
+  "grip_4": {
+    "interval": "4th",
+    "mallets_1_to_4_over": [
+      "C4",
+      "F4",
+      "D5",
+      "G5"
+    ],
+    "heads_apart_mm": {
+      "L": 200,
+      "R": 181
+    }
+  },
+  "grip_6": {
+    "interval": "6th",
+    "mallets_1_to_4_over": [
+      "C4",
+      "A4",
+      "B4",
+      "G5"
+    ],
+    "heads_apart_mm": {
+      "L": 330,
+      "R": 305
+    }
+  },
+  "double_vertical": {
+    "length": 6,
+    "about": "double vertical strokes with all four mallets; the interval changes on the way up",
+    "strikes": [
+      {
+        "time": 0.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4",
+        "interval": "3rd"
+      },
+      {
+        "time": 0.5,
+        "hand": "L",
+        "mallet": 2,
+        "note": "E4",
+        "interval": "3rd"
+      },
+      {
+        "time": 0.5,
+        "hand": "R",
+        "mallet": 3,
+        "note": "E5",
+        "interval": "3rd"
+      },
+      {
+        "time": 0.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5",
+        "interval": "3rd"
+      },
+      {
+        "time": 1.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4",
+        "interval": "4th"
+      },
+      {
+        "time": 1.5,
+        "hand": "L",
+        "mallet": 2,
+        "note": "F4",
+        "interval": "4th"
+      },
+      {
+        "time": 1.5,
+        "hand": "R",
+        "mallet": 3,
+        "note": "D5",
+        "interval": "4th"
+      },
+      {
+        "time": 1.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5",
+        "interval": "4th"
+      },
+      {
+        "time": 2.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4",
+        "interval": "5th"
+      },
+      {
+        "time": 2.5,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4",
+        "interval": "5th"
+      },
+      {
+        "time": 2.5,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5",
+        "interval": "5th"
+      },
+      {
+        "time": 2.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5",
+        "interval": "5th"
+      },
+      {
+        "time": 3.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4",
+        "interval": "6th"
+      },
+      {
+        "time": 3.5,
+        "hand": "L",
+        "mallet": 2,
+        "note": "A4",
+        "interval": "6th"
+      },
+      {
+        "time": 3.5,
+        "hand": "R",
+        "mallet": 3,
+        "note": "B4",
+        "interval": "6th"
+      },
+      {
+        "time": 3.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5",
+        "interval": "6th"
+      },
+      {
+        "time": 4.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4",
+        "interval": "5th"
+      },
+      {
+        "time": 4.5,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4",
+        "interval": "5th"
+      },
+      {
+        "time": 4.5,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5",
+        "interval": "5th"
+      },
+      {
+        "time": 4.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5",
+        "interval": "5th"
+      },
+      {
+        "time": 5.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4",
+        "interval": "4th"
+      },
+      {
+        "time": 5.5,
+        "hand": "L",
+        "mallet": 2,
+        "note": "F4",
+        "interval": "4th"
+      },
+      {
+        "time": 5.5,
+        "hand": "R",
+        "mallet": 3,
+        "note": "D5",
+        "interval": "4th"
+      },
+      {
+        "time": 5.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5",
+        "interval": "4th"
+      }
+    ]
+  },
+  "single_independent_R": {
+    "length": 5,
+    "about": "one mallet strikes; the other mallet of the same hand is the axis and only spins in place",
+    "interval": "5th",
+    "strikes": [
+      {
+        "time": 1,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 1.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 2,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 2.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 3,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 3.5,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 4,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 4.5,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      }
+    ],
+    "steps": [
+      {
+        "name": "낮게 준비",
+        "time": 0.25
+      },
+      {
+        "name": "바깥 말렛만",
+        "time": 0.83
+      },
+      {
+        "name": "안쪽 말렛만",
+        "time": 2.83
+      }
+    ]
+  },
+  "single_independent_L": {
+    "length": 5,
+    "about": "one mallet strikes; the other mallet of the same hand is the axis and only spins in place",
+    "interval": "5th",
+    "strikes": [
+      {
+        "time": 1,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 1.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 2,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 2.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 3,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 3.5,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 4,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 4.5,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      }
+    ],
+    "steps": [
+      {
+        "name": "낮게 준비",
+        "time": 0.25
+      },
+      {
+        "name": "바깥 말렛만",
+        "time": 0.83
+      },
+      {
+        "name": "안쪽 말렛만",
+        "time": 2.83
+      }
+    ]
+  },
+  "single_alternating_R": {
+    "length": 5,
+    "about": "the two mallets of one hand alternate, one turn for each note",
+    "interval": "5th",
+    "strikes": [
+      {
+        "time": 1,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 1.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 2,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 2.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 3,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 3.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 4,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 4.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      }
+    ],
+    "steps": [
+      {
+        "name": "먼저 칠 말렛 들기",
+        "time": 0.74
+      },
+      {
+        "name": "안쪽을 치면 바깥이 올라감",
+        "time": 1.0035
+      },
+      {
+        "name": "바깥을 치면 안쪽이 올라감",
+        "time": 1.5035
+      }
+    ]
+  },
+  "single_alternating_L": {
+    "length": 5,
+    "about": "the two mallets of one hand alternate, one turn for each note",
+    "interval": "5th",
+    "strikes": [
+      {
+        "time": 1,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 1.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 2,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 2.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 3,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 3.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 4,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 4.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      }
+    ],
+    "steps": [
+      {
+        "name": "먼저 칠 말렛 들기",
+        "time": 0.74
+      },
+      {
+        "name": "안쪽을 치면 바깥이 올라감",
+        "time": 1.0035
+      },
+      {
+        "name": "바깥을 치면 안쪽이 올라감",
+        "time": 1.5035
+      }
+    ]
+  },
+  "double_lateral_R": {
+    "length": 4,
+    "about": "both mallets start up; one motion makes two notes",
+    "interval": "5th",
+    "strikes": [
+      {
+        "time": 0.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 0.75,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 1,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 1.25,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 2.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 2.75,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 3,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 3.25,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      }
+    ],
+    "steps": [
+      {
+        "name": "둘 다 위에서 시작",
+        "time": 0.2
+      },
+      {
+        "name": "내리다가 돌려 첫 음",
+        "time": 0.5035
+      },
+      {
+        "name": "그대로 이어 둘째 음",
+        "time": 0.7535
+      }
+    ]
+  },
+  "double_lateral_L": {
+    "length": 4,
+    "about": "both mallets start up; one motion makes two notes",
+    "interval": "5th",
+    "strikes": [
+      {
+        "time": 0.5,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      },
+      {
+        "time": 0.75,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 1,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 1.25,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 2.5,
+        "hand": "R",
+        "mallet": 4,
+        "note": "G5"
+      },
+      {
+        "time": 2.75,
+        "hand": "R",
+        "mallet": 3,
+        "note": "C5"
+      },
+      {
+        "time": 3,
+        "hand": "L",
+        "mallet": 2,
+        "note": "G4"
+      },
+      {
+        "time": 3.25,
+        "hand": "L",
+        "mallet": 1,
+        "note": "C4"
+      }
+    ],
+    "steps": [
+      {
+        "name": "둘 다 위에서 시작",
+        "time": 0.2
+      },
+      {
+        "name": "내리다가 돌려 첫 음",
+        "time": 0.5035
+      },
+      {
+        "name": "그대로 이어 둘째 음",
+        "time": 0.7535
+      }
+    ]
+  }
+}

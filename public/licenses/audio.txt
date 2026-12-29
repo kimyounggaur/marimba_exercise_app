@@ -1,0 +1,21 @@
+이 화면에서 쓴 자료와 이용 조건
+
+1. 소리를 재는 데 쓰고, 견주기에서 들려주는 실제 녹음
+   University of Iowa Electronic Music Studios, Musical Instrument Samples (Marimba: yarn, cord, rubber, ff, C2~C7, 182개)
+   https://theremin.music.uiowa.edu/MIS.html
+   사이트 안내: 어떤 용도로도 제한 없이 내려받아 쓸 수 있다.
+   ref 폴더의 27개는 이 녹음의 앞부분을 잘라 MP3 로 줄인 것이다. 소리의 높이는 바꾸지 않았다.
+
+2. 다른 마림바와 견주는 데 쓴 녹음(이 화면에는 들어 있지 않음)
+   Versilian Studios Chamber Orchestra 2: Community Edition (Marimba, 10개)
+   https://github.com/sgossner/VSCO-2-CE
+   Creative Commons CC0 1.0 (조건 없이 쓸 수 있음)
+
+3. 합성음
+   engine 폴더의 계산식과, 위 녹음에서 잰 숫자(떨림의 높이, 세기, 사라지는 시간)로 만든다. 녹음은 들어 있지 않다.
+
+4. 글꼴
+   Noto Sans KR (SIL Open Font License 1.1), Google Fonts 에서 불러온다.
+
+5. 음판의 나뭇결 그림
+   이 프로젝트의 3D 화면을 위해 계산해서 그린 것이다. 사진이 아니다.

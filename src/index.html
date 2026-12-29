@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f0f5fd">
+  <title>마림바 연주 배우기</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <div class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" fill="currentColor"><g transform="rotate(-12 16 16)"><rect x="4" y="6" width="4" height="21" rx="1.6"/><rect x="10.5" y="6" width="4" height="18" rx="1.6"/><rect x="17" y="6" width="4" height="15" rx="1.6"/><rect x="23.5" y="6" width="4" height="12" rx="1.6"/></g></svg></div>
+  <h1>마림바 연주 배우기</h1>
+  <button class="icon" id="sound" aria-label="소리 끄기"></button>
+  <button class="icon" id="help" aria-label="연습 안내와 단축키" data-ic="menu"></button>
+</header>
+<main>
+<section class="stage">
+  <div class="info">
+    <div>
+      <button id="mode" aria-label="연습 방식 선택" aria-haspopup="dialog"><span>한 음 치기</span><i data-ic="down"></i></button>
+      <h2 aria-live="polite"><span id="name">가온 도</span> <span id="pitch">C4</span></h2>
+    </div>
+    <svg id="staff" viewBox="0 0 105 82" aria-label="높은음자리표"></svg>
+  </div>
+  <div id="scene">
+    <canvas id="canvas" aria-label="마림바와 양손의 3D 시범"></canvas>
+    <div id="loading" role="status">마림바를 준비하고 있어요</div>
+    <div id="fallback" hidden></div>
+    <button id="overview" aria-label="두 옥타브에서 지금 음의 위치 보기"></button>
+    <button class="glass" id="view"><i data-ic="camera"></i><span>연주자 시점</span><i data-ic="down"></i></button>
+    <button class="glass icon" id="zoom" aria-label="무대 확대" data-ic="expand"></button>
+  </div>
+  <p class="lesson-tip" id="stage-tip"></p>
+  <p class="current-hit" id="current-hit" hidden></p>
+  <div id="variants" class="variants" aria-label="자세 선택" hidden></div>
+  <div id="steps" class="steps" aria-label="동작을 멈춰 보기"></div>
+  <div class="timeline" id="timeline">
+    <label for="progress">장면 이동</label>
+    <input id="progress" type="range" min="0" max="1000" value="0" aria-label="시범 장면 이동">
+    <output id="time">0:00 / 0:00</output>
+  </div>
+  <div class="tools">
+    <div class="hands" aria-label="연주할 손"><button id="L"><i></i>왼손</button><button id="R"><i></i>오른손</button></div>
+    <button id="speed" aria-label="보기 속도 변경">1×</button>
+    <button id="play"><i data-ic="play"></i><span>시범 보기</span></button>
+  </div>
+</section>
+<aside>
+  <button class="browse-lessons" id="browse-lessons">연주법과 테크닉 고르기 <span aria-hidden="true">→</span></button>
+  <section class="select" id="note-panel">
+    <div class="wide"><h3>지금 배울 음</h3><button id="keys" data-ic="keyboard" aria-label="단축키 보기"></button></div>
+    <div class="tabs" aria-label="음 선택">
+      <button>낮은 계이름</button><button>높은 계이름</button><button>반음</button>
+    </div>
+    <div id="notes"></div>
+    <div class="tip"><i data-ic="target"></i><span id="tip"></span></div>
+  </section>
+  <section class="lesson-panel">
+    <div class="lesson-head"><div><h3>연주법 배우기</h3><p>보고 싶은 동작을 골라 보세요.</p></div></div>
+    <div id="lessons"></div>
+  </section>
+</aside>
+</main>
+<footer>3D 동작은 강사 확인 전 시안입니다 <b>·</b> <button id="about">자료 안내</button></footer>
+<dialog aria-labelledby="dialogTitle"><div class="head"><h3 id="dialogTitle"></h3><button class="icon" id="close" aria-label="닫기" data-ic="close"></button></div><div id="sheet"></div></dialog>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

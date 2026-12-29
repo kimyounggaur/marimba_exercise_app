@@ -1,0 +1,1625 @@
+{
+ "title": "마림바 3D 손: 두 말렛 연주법",
+ "made": "2026-12-29",
+ "status": "강사 확인 전",
+ "decided": {
+  "spread": "76도",
+  "accidentals": "윗줄도 음판 가운데"
+ },
+ "hand": "공용 손 v1",
+ "unit": "GLB는 m, 때는 초",
+ "axes": "x 연주자 오른쪽, y 위(0 = 아랫줄 음판의 윗면), z 연주자 쪽. 원점은 도4(C4) 음판의 가운데",
+ "mallet": {
+  "length_mm": 420,
+  "head_mm": 36,
+  "fulcrum_mm": 132
+ },
+ "instrument": {
+  "range": "A2-C7",
+  "bars": 52,
+  "note": "음판의 길이와 틈은 어림값"
+ },
+ "colors": {
+  "L": "#207C9A",
+  "R": "#D16B3B"
+ },
+ "glb": {
+  "grip": {
+   "standard": "glb/marimba_1_grip.glb",
+   "web": "glb/marimba_1_grip_web.glb",
+   "poses": {
+    "grip_mid": "보통 76도",
+    "grip_close": "좁게 64도",
+    "grip_wide": "넓게 88도"
+   }
+  },
+  "basic": {
+   "standard": "glb/marimba_2_basic.glb",
+   "web": "glb/marimba_2_basic_web.glb",
+   "clips": {
+    "s02_stand": {
+     "name": "선 자세",
+     "cards": [
+      "02",
+      "03"
+     ],
+     "seconds": 0,
+     "loop": false,
+     "strikes": [],
+     "steps": [],
+     "guide_body": true
+    },
+    "s04_step": {
+     "name": "옆걸음",
+     "cards": [
+      "04"
+     ],
+     "seconds": 7,
+     "loop": true,
+     "strikes": [],
+     "steps": [],
+     "guide_body": true
+    },
+    "s11_stroke_R": {
+     "name": "한 타",
+     "cards": [
+      "11",
+      "12",
+      "13"
+     ],
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "E4",
+       "korean": "미4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "s11_stroke_L": {
+     "name": "한 타",
+     "cards": [
+      "11",
+      "12",
+      "13"
+     ],
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "s14_alt_R": {
+     "name": "양손 교대",
+     "cards": [
+      "14",
+      "15"
+     ],
+     "first": "오른손",
+     "seconds": 4,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.5,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2.5,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 3.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "R 타격 · L 준비",
+       "time": 0.5035
+      },
+      {
+       "name": "L 타격 · R 회복",
+       "time": 1.5035
+      }
+     ]
+    },
+    "s14_alt_L": {
+     "name": "양손 교대",
+     "cards": [
+      "14",
+      "15"
+     ],
+     "first": "왼손",
+     "seconds": 4,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.5,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 3.5,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "L 타격 · R 회복",
+       "time": 0.5035
+      },
+      {
+       "name": "R 타격 · L 준비",
+       "time": 1.5035
+      }
+     ]
+    },
+    "note_C4_R": {
+     "name": "음별 자리",
+     "note": "C4",
+     "korean": "도4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_C4_L": {
+     "name": "음별 자리",
+     "note": "C4",
+     "korean": "도4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_Cs4_R": {
+     "name": "음별 자리",
+     "note": "Cs4",
+     "korean": "도#4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "C#4",
+       "korean": "도#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_Cs4_L": {
+     "name": "음별 자리",
+     "note": "Cs4",
+     "korean": "도#4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "C#4",
+       "korean": "도#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_D4_R": {
+     "name": "음별 자리",
+     "note": "D4",
+     "korean": "레4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "D4",
+       "korean": "레4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_D4_L": {
+     "name": "음별 자리",
+     "note": "D4",
+     "korean": "레4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "D4",
+       "korean": "레4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_Ds4_R": {
+     "name": "음별 자리",
+     "note": "Ds4",
+     "korean": "레#4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "D#4",
+       "korean": "레#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_Ds4_L": {
+     "name": "음별 자리",
+     "note": "Ds4",
+     "korean": "레#4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "D#4",
+       "korean": "레#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_E4_R": {
+     "name": "음별 자리",
+     "note": "E4",
+     "korean": "미4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "E4",
+       "korean": "미4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_E4_L": {
+     "name": "음별 자리",
+     "note": "E4",
+     "korean": "미4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "E4",
+       "korean": "미4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_F4_R": {
+     "name": "음별 자리",
+     "note": "F4",
+     "korean": "파4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "F4",
+       "korean": "파4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_F4_L": {
+     "name": "음별 자리",
+     "note": "F4",
+     "korean": "파4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "F4",
+       "korean": "파4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_Fs4_R": {
+     "name": "음별 자리",
+     "note": "Fs4",
+     "korean": "파#4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "F#4",
+       "korean": "파#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_Fs4_L": {
+     "name": "음별 자리",
+     "note": "Fs4",
+     "korean": "파#4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "F#4",
+       "korean": "파#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_G4_R": {
+     "name": "음별 자리",
+     "note": "G4",
+     "korean": "솔4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "G4",
+       "korean": "솔4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_G4_L": {
+     "name": "음별 자리",
+     "note": "G4",
+     "korean": "솔4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "G4",
+       "korean": "솔4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_Gs4_R": {
+     "name": "음별 자리",
+     "note": "Gs4",
+     "korean": "솔#4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "G#4",
+       "korean": "솔#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_Gs4_L": {
+     "name": "음별 자리",
+     "note": "Gs4",
+     "korean": "솔#4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "G#4",
+       "korean": "솔#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_A4_R": {
+     "name": "음별 자리",
+     "note": "A4",
+     "korean": "라4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "A4",
+       "korean": "라4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_A4_L": {
+     "name": "음별 자리",
+     "note": "A4",
+     "korean": "라4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "A4",
+       "korean": "라4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_As4_R": {
+     "name": "음별 자리",
+     "note": "As4",
+     "korean": "라#4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "A#4",
+       "korean": "라#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_As4_L": {
+     "name": "음별 자리",
+     "note": "As4",
+     "korean": "라#4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "A#4",
+       "korean": "라#4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_B4_R": {
+     "name": "음별 자리",
+     "note": "B4",
+     "korean": "시4",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "B4",
+       "korean": "시4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_B4_L": {
+     "name": "음별 자리",
+     "note": "B4",
+     "korean": "시4",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "B4",
+       "korean": "시4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_C5_R": {
+     "name": "음별 자리",
+     "note": "C5",
+     "korean": "도5",
+     "hand": "오른손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "R",
+       "note": "C5",
+       "korean": "도5"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    },
+    "note_C5_L": {
+     "name": "음별 자리",
+     "note": "C5",
+     "korean": "도5",
+     "hand": "왼손",
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.8,
+       "hand": "L",
+       "note": "C5",
+       "korean": "도5"
+      }
+     ],
+     "steps": [
+      {
+       "name": "준비",
+       "time": 0.3
+      },
+      {
+       "name": "닿는 순간",
+       "time": 0.8035
+      },
+      {
+       "name": "돌아오기",
+       "time": 0.95
+      }
+     ]
+    }
+   }
+  },
+  "play": {
+   "standard": "glb/marimba_3_play.glb",
+   "web": "glb/marimba_3_play_web.glb",
+   "clips": {
+    "s16_scale": {
+     "name": "음계",
+     "cards": [
+      "16"
+     ],
+     "seconds": 16,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.5,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.5,
+       "hand": "L",
+       "note": "D4",
+       "korean": "레4"
+      },
+      {
+       "time": 2.5,
+       "hand": "R",
+       "note": "E4",
+       "korean": "미4"
+      },
+      {
+       "time": 3.5,
+       "hand": "L",
+       "note": "F4",
+       "korean": "파4"
+      },
+      {
+       "time": 4.5,
+       "hand": "R",
+       "note": "G4",
+       "korean": "솔4"
+      },
+      {
+       "time": 5.5,
+       "hand": "L",
+       "note": "A4",
+       "korean": "라4"
+      },
+      {
+       "time": 6.5,
+       "hand": "R",
+       "note": "B4",
+       "korean": "시4"
+      },
+      {
+       "time": 7.5,
+       "hand": "L",
+       "note": "C5",
+       "korean": "도5"
+      },
+      {
+       "time": 8.5,
+       "hand": "R",
+       "note": "C5",
+       "korean": "도5"
+      },
+      {
+       "time": 9.5,
+       "hand": "L",
+       "note": "B4",
+       "korean": "시4"
+      },
+      {
+       "time": 10.5,
+       "hand": "R",
+       "note": "A4",
+       "korean": "라4"
+      },
+      {
+       "time": 11.5,
+       "hand": "L",
+       "note": "G4",
+       "korean": "솔4"
+      },
+      {
+       "time": 12.5,
+       "hand": "R",
+       "note": "F4",
+       "korean": "파4"
+      },
+      {
+       "time": 13.5,
+       "hand": "L",
+       "note": "E4",
+       "korean": "미4"
+      },
+      {
+       "time": 14.5,
+       "hand": "R",
+       "note": "D4",
+       "korean": "레4"
+      },
+      {
+       "time": 15.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "올라가기",
+       "time": 0.5035
+      },
+      {
+       "name": "내려오기",
+       "time": 8.5035
+      }
+     ]
+    },
+    "s17_leap": {
+     "name": "도약",
+     "cards": [
+      "17",
+      "18"
+     ],
+     "seconds": 4,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.5,
+       "hand": "R",
+       "note": "G4",
+       "korean": "솔4"
+      },
+      {
+       "time": 2.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 3.5,
+       "hand": "R",
+       "note": "G4",
+       "korean": "솔4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "눈이 먼저 · 이동 준비",
+       "time": 0.5035
+      },
+      {
+       "name": "이동 후 타격 · 복귀",
+       "time": 1.5035
+      }
+     ]
+    },
+    "s19_cross": {
+     "name": "교차",
+     "cards": [
+      "19",
+      "20"
+     ],
+     "seconds": 4,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.5,
+       "hand": "R",
+       "note": "E4",
+       "korean": "미4"
+      },
+      {
+       "time": 1.5,
+       "hand": "L",
+       "note": "G4",
+       "korean": "솔4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "교차 전: 통과 경로 확보",
+       "time": 0.6
+      },
+      {
+       "name": "교차 타격 후 풀기",
+       "time": 1.5035
+      }
+     ]
+    },
+    "s21_double": {
+     "name": "동시 타격",
+     "cards": [
+      "21"
+     ],
+     "seconds": 2,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.5,
+       "hand": "R",
+       "note": "E4",
+       "korean": "미4"
+      },
+      {
+       "time": 0.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "함께 준비",
+       "time": 0.1
+      },
+      {
+       "name": "두 음을 같은 순간에",
+       "time": 0.5035
+      },
+      {
+       "name": "함께 회복",
+       "time": 0.66
+      }
+     ]
+    },
+    "s22_roll_R": {
+     "name": "한 음 롤",
+     "cards": [
+      "22",
+      "23"
+     ],
+     "first": "오른손",
+     "seconds": 4,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.5,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 0.625,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 0.75,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 0.875,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.125,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.25,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.375,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.5,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.625,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.75,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.875,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2.125,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2.25,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2.375,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "한 번씩 교대하는 롤",
+       "time": 1.0035
+      },
+      {
+       "name": "소리를 들으며 연결 · 끝맺기",
+       "time": 2.62
+      }
+     ]
+    },
+    "s22_roll_L": {
+     "name": "한 음 롤",
+     "cards": [
+      "22",
+      "23"
+     ],
+     "first": "왼손",
+     "seconds": 4,
+     "loop": true,
+     "strikes": [
+      {
+       "time": 0.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 0.625,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 0.75,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 0.875,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.125,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.25,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.375,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.5,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.625,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.75,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 1.875,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2.125,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2.25,
+       "hand": "L",
+       "note": "C4",
+       "korean": "도4"
+      },
+      {
+       "time": 2.375,
+       "hand": "R",
+       "note": "C4",
+       "korean": "도4"
+      }
+     ],
+     "steps": [
+      {
+       "name": "한 번씩 교대하는 롤",
+       "time": 1.0035
+      },
+      {
+       "name": "소리를 들으며 연결 · 끝맺기",
+       "time": 2.62
+      }
+     ]
+    }
+   }
+  },
+  "body": "glb/marimba_body.glb",
+  "mallet": "glb/mallet.glb",
+  "nodes": {
+   "player": "두 손과 팔 전체",
+   "bars": "bar_<음> 52개(반음은 bar_Cs4 처럼 s)",
+   "guide_body": "자세를 보여 주는 마네킹. s02_stand 와 s04_step 에서만 보인다"
+  }
+ },
+ "png": {
+  "card": {
+   "01": "png/card/01.png",
+   "02": "png/card/02.png",
+   "03": "png/card/03.png",
+   "04": "png/card/04.png",
+   "05": "png/card/05.png",
+   "06": "png/card/06.png",
+   "07": "png/card/07.png",
+   "08": "png/card/08.png",
+   "09": "png/card/09.png",
+   "10": "png/card/10.png",
+   "11": "png/card/11.png",
+   "12": "png/card/12.png",
+   "13": "png/card/13.png",
+   "14": "png/card/14.png",
+   "15": "png/card/15.png",
+   "16": "png/card/16.png",
+   "17": "png/card/17.png",
+   "18": "png/card/18.png",
+   "19": "png/card/19.png",
+   "20": "png/card/20.png",
+   "21": "png/card/21.png",
+   "22": "png/card/22.png",
+   "23": "png/card/23.png",
+   "24": "png/card/24.png"
+  },
+  "step": {
+   "01": "png/step/01.png",
+   "02": "png/step/02.png",
+   "03": "png/step/03.png",
+   "04": "png/step/04.png",
+   "09": "png/step/09.png",
+   "11_R": "png/step/11_R.png",
+   "11_L": "png/step/11_L.png",
+   "12_R": "png/step/12_R.png",
+   "12_L": "png/step/12_L.png",
+   "13_R": "png/step/13_R.png",
+   "13_L": "png/step/13_L.png",
+   "14": "png/step/14.png",
+   "15": "png/step/15.png",
+   "16": "png/step/16.png",
+   "17": "png/step/17.png",
+   "18": "png/step/18.png",
+   "19": "png/step/19.png",
+   "20": "png/step/20.png",
+   "21": "png/step/21.png",
+   "22": "png/step/22.png",
+   "23": "png/step/23.png"
+  },
+  "note": {
+   "C4_R": "png/note/C4_R.png",
+   "C4_L": "png/note/C4_L.png",
+   "Cs4_R": "png/note/Cs4_R.png",
+   "Cs4_L": "png/note/Cs4_L.png",
+   "D4_R": "png/note/D4_R.png",
+   "D4_L": "png/note/D4_L.png",
+   "Ds4_R": "png/note/Ds4_R.png",
+   "Ds4_L": "png/note/Ds4_L.png",
+   "E4_R": "png/note/E4_R.png",
+   "E4_L": "png/note/E4_L.png",
+   "F4_R": "png/note/F4_R.png",
+   "F4_L": "png/note/F4_L.png",
+   "Fs4_R": "png/note/Fs4_R.png",
+   "Fs4_L": "png/note/Fs4_L.png",
+   "G4_R": "png/note/G4_R.png",
+   "G4_L": "png/note/G4_L.png",
+   "Gs4_R": "png/note/Gs4_R.png",
+   "Gs4_L": "png/note/Gs4_L.png",
+   "A4_R": "png/note/A4_R.png",
+   "A4_L": "png/note/A4_L.png",
+   "As4_R": "png/note/As4_R.png",
+   "As4_L": "png/note/As4_L.png",
+   "B4_R": "png/note/B4_R.png",
+   "B4_L": "png/note/B4_L.png",
+   "C5_R": "png/note/C5_R.png",
+   "C5_L": "png/note/C5_L.png"
+  },
+  "grip": {
+   "two_R_thumb": "png/grip/two_R_thumb.png",
+   "two_R_under": "png/grip/two_R_under.png",
+   "two_R_top": "png/grip/two_R_top.png",
+   "two_R_pinky": "png/grip/two_R_pinky.png",
+   "two_L_thumb": "png/grip/two_L_thumb.png",
+   "two_L_under": "png/grip/two_L_under.png",
+   "two_L_top": "png/grip/two_L_top.png",
+   "two_L_pinky": "png/grip/two_L_pinky.png"
+  }
+ },
+ "data": {
+  "notes": "data/notes.json"
+ },
+ "names": {
+  "grip": {
+   "two": "두 말렛"
+  },
+  "hand": {
+   "R": "오른손",
+   "L": "왼손"
+  },
+  "view": {
+   "thumb": "엄지 쪽",
+   "under": "아래에서",
+   "top": "위에서",
+   "pinky": "새끼 쪽"
+  },
+  "step": {
+   "01": "악기와 말렛",
+   "02": "선 자세",
+   "03": "악기 높이",
+   "04": "옆걸음",
+   "09": "음판 배열",
+   "11": "준비",
+   "12": "닿는 순간",
+   "13": "돌아오기",
+   "14": "교대: 오른손 타격",
+   "15": "교대: 왼손 타격",
+   "16": "음계",
+   "17": "도약: 이동 준비",
+   "18": "도약: 타격",
+   "19": "교차: 길 확보",
+   "20": "교차: 타격",
+   "21": "동시 타격",
+   "22": "롤",
+   "23": "롤 끝맺기"
+  },
+  "note": {
+   "C4": "도4",
+   "Cs4": "도#4",
+   "D4": "레4",
+   "Ds4": "레#4",
+   "E4": "미4",
+   "F4": "파4",
+   "Fs4": "파#4",
+   "G4": "솔4",
+   "Gs4": "솔#4",
+   "A4": "라4",
+   "As4": "라#4",
+   "B4": "시4",
+   "C5": "도5"
+  }
+ }
+}
